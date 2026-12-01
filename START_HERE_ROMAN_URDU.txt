@@ -1,0 +1,20 @@
+DEGREEFLOW COMPLETE - ROMAN URDU START
+
+1) ZIP Extract All karo.
+2) Android Studio -> File -> Open -> woh folder select karo jisme app, settings.gradle.kts aur gradlew.bat hain.
+3) Tools -> SDK Manager: API 35 platform install ho.
+4) Android Studio Terminal mein (PowerShell):
+
+$sdk = "$env:LOCALAPPDATA\Android\Sdk"
+Set-Content "local.properties" -Value "sdk.dir=$($sdk.Replace('\','/'))"
+java -version
+.\gradlew.bat assembleDebug
+
+5) BUILD SUCCESSFUL aaye to Device Manager ka emulator start karo aur Run arrow press karo.
+6) NEW FEATURES:
+   - Courses -> Interactive prerequisite map (graphical)
+   - Semesters -> Auto-generate multi-semester roadmap (preview, phir confirm Apply)
+   - Graduation -> Edit rules (overall + Core/General/Elective credit limits)
+7) Yeh 78-credit curriculum DEMO hai, official Bahria course list nahi.
+8) Java 25 installed rakho, is project ke liye JDK 17 install mat karo.
+9) Agar build error aaye to terminal ka pehla real error bhejo, warning nahin.

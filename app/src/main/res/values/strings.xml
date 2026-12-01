@@ -1,0 +1,4 @@
+<resources>
+<string name="app_name">DegreeFlow • Degree Completion Planner</string>
+<string name="dashboard">Home</string><string name="courses">Courses</string><string name="semesters">Planner</string><string name="audit">Graduation</string><string name="add_course">Add course</string>
+</resources>

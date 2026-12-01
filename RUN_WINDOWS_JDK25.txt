@@ -1,0 +1,26 @@
+DEGREEFLOW — WINDOWS + JDK 25 START GUIDE
+
+1. Extract DegreeFlow_Professional.zip in a folder (don't open ZIP directly in Android Studio).
+2. Android Studio > File > Open > choose the folder containing 'app' and 'settings.gradle.kts'.
+3. Tools > SDK Manager: install Android SDK Platform 35 if missing.
+4. Open Terminal INSIDE the project folder. Run:
+
+    $sdk = "$env:LOCALAPPDATA\Android\Sdk"
+    Set-Content -Path "local.properties" -Value "sdk.dir=$($sdk.Replace('\','/'))"
+    java -version
+    .\gradlew.bat assembleDebug
+
+Your previous successful Windows setup used Java 25.0.3, Gradle 9.1.0 and Android SDK:
+C:/Users/admin/AppData/Local/Android/Sdk
+If java -version fails, make sure JDK 25 bin is on PATH and JAVA_HOME points to the JDK folder.
+
+5. Build must show BUILD SUCCESSFUL.
+6. Android Studio > Tools > Device Manager > start emulator > choose app > Run (green triangle).
+7. APK will be in app\build\outputs\apk\debug\app-debug.apk.
+
+WARNINGS about native Java access or SDK XML alone are not fatal; look for BUILD SUCCESSFUL/FAILED.
+
+No Firebase, sign-in, paid API or database server is needed.
+READ README.md for feature and testing details.
+
+NEW: open Gradution → Edit rules, Courses → Prerequisite map, Semesters → Smart roadmap. New SQLite schema version 2 migrates existing data.

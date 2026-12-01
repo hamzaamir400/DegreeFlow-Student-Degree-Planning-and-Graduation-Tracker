@@ -1,0 +1,26 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:orientation="vertical" android:layout_width="match_parent" android:layout_height="match_parent" android:background="@color/bg">
+    <LinearLayout android:layout_width="match_parent" android:layout_height="74dp" android:gravity="center_vertical"
+        android:background="@color/surface" android:paddingHorizontal="20dp" android:orientation="horizontal">
+        <TextView android:layout_width="42dp" android:layout_height="42dp" android:gravity="center"
+            android:text="D" android:textColor="@color/white" android:textStyle="bold" android:textSize="23sp"
+            android:background="@drawable/df_hero" />
+        <LinearLayout android:layout_width="0dp" android:layout_weight="1" android:layout_height="wrap_content"
+            android:orientation="vertical" android:layout_marginStart="12dp">
+            <TextView android:text="degreeflow" android:textStyle="bold" android:letterSpacing="-0.04"
+                android:textSize="21sp" android:textColor="@color/text" android:layout_width="match_parent" android:layout_height="wrap_content"/>
+            <TextView android:text="ACADEMIC PLANNING STUDIO" android:textAllCaps="true" android:letterSpacing="0.12"
+                android:textSize="9sp" android:textColor="@color/muted" android:layout_width="match_parent" android:layout_height="wrap_content" />
+        </LinearLayout>
+        <ImageButton android:id="@+id/buttonSettings" android:layout_width="43dp" android:layout_height="43dp"
+            android:padding="10dp" android:contentDescription="Settings" android:background="@drawable/df_soft" android:src="@drawable/df_settings_icon" />
+    </LinearLayout>
+    <View android:layout_width="match_parent" android:layout_height="1dp" android:background="@color/line" />
+    <FrameLayout android:id="@+id/fragmentHost" android:layout_width="match_parent"
+        android:layout_height="0dp" android:layout_weight="1" />
+    <com.google.android.material.bottomnavigation.BottomNavigationView
+        android:id="@+id/bottomNavigation" android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:minHeight="64dp" android:background="@color/surface" app:itemIconTint="@color/nav_colors"
+        app:itemTextColor="@color/nav_colors" app:labelVisibilityMode="labeled" app:menu="@menu/bottom_menu"
+        app:itemRippleColor="@color/teal_light"/>
+</LinearLayout>

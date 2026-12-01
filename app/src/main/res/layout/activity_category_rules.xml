@@ -1,0 +1,24 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" android:layout_width="match_parent" android:layout_height="match_parent" android:orientation="vertical" android:background="@color/bg">
+    <com.google.android.material.appbar.MaterialToolbar android:id="@+id/rulesToolbar" android:layout_width="match_parent" android:layout_height="60dp" android:background="@color/surface" app:title="Graduation rules" app:titleTextColor="@color/text" app:navigationIcon="@drawable/ic_back" app:navigationIconTint="@color/text" />
+    <ScrollView android:layout_width="match_parent" android:layout_height="match_parent">
+      <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:padding="20dp" android:paddingBottom="32dp" android:orientation="vertical">
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:background="@drawable/df_hero" android:padding="22dp">
+            <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="BUILD YOUR DEGREE RULEBOOK" android:textColor="#91E3CC" android:letterSpacing="0.12" android:textStyle="bold" android:textSize="11sp"/>
+            <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Track what really matters." android:textColor="#FFFFFF" android:textStyle="bold" android:textSize="25sp" android:layout_marginTop="10dp"/>
+            <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Enter your university's overall credit requirement and category minimums. Required course completion is always checked separately." android:textColor="#BFD9DB" android:textSize="13sp" android:layout_marginTop="8dp" />
+        </LinearLayout>
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:background="@drawable/df_surface" android:orientation="vertical" android:padding="21dp" android:layout_marginTop="18dp">
+            <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Total required credits" android:textStyle="bold" android:textColor="@color/text" android:textSize="15sp" />
+            <EditText android:id="@+id/inputTotal" android:layout_width="match_parent" android:layout_height="52dp" android:inputType="number" android:background="@drawable/df_input" android:paddingHorizontal="16dp" android:layout_marginTop="8dp" android:textColor="@color/text" />
+            <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Core minimum credits" android:textStyle="bold" android:textColor="@color/text" android:textSize="15sp" android:layout_marginTop="16dp" />
+            <EditText android:id="@+id/inputCore" android:layout_width="match_parent" android:layout_height="52dp" android:inputType="number" android:background="@drawable/df_input" android:paddingHorizontal="16dp" android:layout_marginTop="8dp" android:textColor="@color/text" />
+            <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="General education minimum" android:textStyle="bold" android:textColor="@color/text" android:textSize="15sp" android:layout_marginTop="16dp" />
+            <EditText android:id="@+id/inputGeneral" android:layout_width="match_parent" android:layout_height="52dp" android:inputType="number" android:background="@drawable/df_input" android:paddingHorizontal="16dp" android:layout_marginTop="8dp" android:textColor="@color/text" />
+            <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Elective minimum credits" android:textStyle="bold" android:textColor="@color/text" android:textSize="15sp" android:layout_marginTop="16dp" />
+            <EditText android:id="@+id/inputElective" android:layout_width="match_parent" android:layout_height="52dp" android:inputType="number" android:background="@drawable/df_input" android:paddingHorizontal="16dp" android:layout_marginTop="8dp" android:textColor="@color/text" />
+        </LinearLayout>
+        <com.google.android.material.button.MaterialButton android:id="@+id/buttonSaveRules" android:layout_width="match_parent" android:layout_height="55dp" android:text="Save degree requirements" android:textAllCaps="false" android:layout_marginTop="17dp" app:cornerRadius="16dp"/>
+        <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Demo defaults: 78 total credits (51 Core, 21 General, 6 Elective). These are not official Bahria University requirements." android:layout_marginTop="15dp" android:textColor="@color/muted" android:textSize="12sp" />
+      </LinearLayout>
+    </ScrollView>
+</LinearLayout>

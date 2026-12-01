@@ -1,0 +1,21 @@
+<resources>
+    <color name="navy">#173447</color>
+    <color name="navy_light">#254B60</color>
+    <color name="navy_deep">#102436</color>
+    <color name="teal">#46D6B2</color>
+    <color name="teal_bright">#38D3AC</color>
+    <color name="teal_light">#1C4743</color>
+    <color name="bg">#0D1923</color>
+    <color name="surface">#172937</color>
+    <color name="text">#EDF5F8</color>
+    <color name="muted">#9DAFBD</color>
+    <color name="line">#304656</color>
+    <color name="amber">#EEC471</color>
+    <color name="amber_light">#4B3B25</color>
+    <color name="blue">#A7B4FF</color>
+    <color name="blue_light">#303A59</color>
+    <color name="danger">#F5A2A2</color>
+    <color name="success">#46D6B2</color>
+    <color name="lavender">#303453</color>
+    <color name="white">#FFFFFF</color>
+</resources>
